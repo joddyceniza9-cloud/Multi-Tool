@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eef1f5">
+  <title>Multi Tool</title>
+  <link rel="stylesheet" href="multi-tool.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">MT</span>
+      <span><span class="brand-name">Multi Tool</span><span class="brand-caption">Team workspace</span></span>
+    </div>
+    <button class="credits-trigger" id="openCredits" type="button" aria-label="View credits" aria-haspopup="dialog" title="Credits">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19v-1.5a5.5 5.5 0 0 1 11 0V19M16 5.5a3 3 0 0 1 0 5.8M16.5 13a5 5 0 0 1 4 4.9V19"/></svg>
+    </button>
+  </header>
+  <main class="home-main">
+    <p class="eyebrow">Your team workspace</p>
+    <h1>Welcome to Multi Tool</h1>
+    <p class="home-intro">Select your team to access the tools you need for your daily work.</p>
+    <nav class="teams" aria-label="Pumili ng team">
+      <a class="team-link" href="export.html" target="multi-tool-export">
+        <span class="team-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m-4 4 4-4 4 4M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg></span>
+        <span class="team-name">Export</span>
+        <span class="team-description">Compare and format your export information.</span>
+        <span class="team-action">Open workspace &rarr;</span>
+      </a>
+      <a class="team-link" href="import.html" target="multi-tool-import">
+        <span class="team-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m-4-4 4 4 4-4M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg></span>
+        <span class="team-name">Import</span>
+        <span class="team-description">Find and highlight information in documents.</span>
+        <span class="team-action">Open workspace &rarr;</span>
+      </a>
+      <a class="team-link" href="booking.html" target="multi-tool-booking">
+        <span class="team-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4m8-4v4M4 10h16m-12 4h3m-3 3h7"/></svg></span>
+        <span class="team-name">Booking</span>
+        <span class="team-description">Review and verify booking documents.</span>
+        <span class="team-action">Open workspace &rarr;</span>
+      </a>
+    </nav>
+  </main>
+  <dialog class="credits-dialog" id="creditsDialog" aria-labelledby="creditsTitle" aria-describedby="creditsIntro">
+    <div class="credits-header">
+      <div>
+        <p class="eyebrow">Multi Tool</p>
+        <h2 id="creditsTitle">Credits</h2>
+        <p id="creditsIntro">Recognizing the people responsible for creating and enhancing these tools.</p>
+      </div>
+      <form method="dialog">
+        <button class="credits-close" type="submit" aria-label="Close credits" title="Close">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </form>
+    </div>
+    <div class="credits-grid">
+      <section class="credits-card">
+        <h3>Diffchecker</h3>
+        <p class="credits-role">Responsible</p>
+        <ul><li>Joddy Boy Ceniza</li><li>Gian Ryel Velasco</li></ul>
+      </section>
+      <section class="credits-card">
+        <h3>Files Diffchecker</h3>
+        <p class="credits-role">Responsible</p>
+        <ul><li>Joddy Boy Ceniza</li></ul>
+      </section>
+      <section class="credits-card">
+        <h3>Email Formatter</h3>
+        <p class="credits-role">Responsible</p>
+        <ul><li>Joddy Boy Ceniza</li></ul>
+      </section>
+      <section class="credits-card">
+        <h3>CNPJ Formatter</h3>
+        <p class="credits-role">Responsible</p>
+        <ul><li>Joddy Boy Ceniza</li></ul>
+      </section>
+      <section class="credits-card">
+        <h3>Word Finder</h3>
+        <p class="credits-role">Responsible</p>
+        <ul><li>Joddy Boy Ceniza</li><li>Ericka Franz Dela Cruz</li></ul>
+      </section>
+      <section class="credits-card">
+        <h3>Booking Comparison and Verification Tool</h3>
+        <p class="credits-role">Responsible</p>
+        <ul><li>Johnson Samortin</li></ul>
+      </section>
+    </div>
+  </dialog>
+  <script>
+    const creditsDialog = document.getElementById('creditsDialog');
+    document.getElementById('openCredits').addEventListener('click', () => {
+      creditsDialog.showModal();
+    });
+    creditsDialog.addEventListener('keydown', event => {
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        creditsDialog.close();
+      }
+    });
+  </script>
+</body>
+</html>
